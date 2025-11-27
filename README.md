@@ -1,0 +1,2 @@
+# SelectStarSQL
+SQL practice problems
